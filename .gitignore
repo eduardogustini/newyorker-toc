@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+
+# Never commit magazine content
+*.pdf
+*.png
+*.jpg
+*.jpeg
